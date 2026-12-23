@@ -24,7 +24,8 @@ interface Props {
 const { title = '', description } = Astro.props
 ---
 
-<Shell title={title} description={description} brand={BRAND} nav={NAV_MODEL} footer={FOOTER}>
+<Shell title={title} description={description} brand={BRAND} nav={NAV_MODEL} footer={FOOTER} externalFonts={false}>
+  <link rel="stylesheet" href="/recs/fonts/fonts.css" slot="head" />
   <meta name="robots" content="noindex, nofollow" slot="head" />
   <slot />
 </Shell>
